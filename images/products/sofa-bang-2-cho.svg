@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3efe8"/><stop offset="1" stop-color="#e4ddd0"/></linearGradient></defs>
+<rect width="600" height="450" fill="url(#bg)"/>
+<rect y="368" width="600" height="82" fill="#000" opacity="0.045"/>
+<ellipse cx="300" cy="372" rx="190" ry="16" fill="#000" opacity="0.14"/>
+<rect x="120" y="165" width="360" height="120" rx="24" fill="#9fb1bd" /><rect x="95" y="215" width="55" height="112" rx="22" fill="#8aa0ae" /><rect x="450" y="215" width="55" height="112" rx="22" fill="#8aa0ae" /><rect x="145" y="185" width="150" height="80" rx="16" fill="#b6c5cf" /><rect x="305" y="185" width="150" height="80" rx="16" fill="#b6c5cf" /><rect x="135" y="258" width="160" height="56" rx="14" fill="#aebdc8" /><rect x="305" y="258" width="160" height="56" rx="14" fill="#aebdc8" /><rect x="120" y="305" width="360" height="20" rx="8" fill="#8aa0ae" /><polygon points="140,325 152,325 158,366 148,366" fill="#b8864b" /><polygon points="448,325 460,325 466,366 456,366" fill="#b8864b" />
+</svg>

@@ -1,0 +1,6 @@
+# Chặn truy cập trực tiếp vào file nội bộ (Apache / WAMP)
+Options -Indexes
+
+<FilesMatch "^(config(\.local)?\.php|_[A-Za-z0-9_]+\.php|README\.md)$">
+  Require all denied
+</FilesMatch>
